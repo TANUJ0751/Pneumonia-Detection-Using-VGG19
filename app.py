@@ -11,6 +11,7 @@ The training of the model and development of this app is done by Tanuj Jain.
 \nThis model is trained on VGG19 model using the Chest X ray dataset.
 
 """)
+st.caption("Created by Tanuj Jain | [Website](https://tanujs.in) | [GitHub](https://github.com/TANUJ0751) | [LinkedIn](https://www.linkedin.com/in/tanujjainprofile)")
 file_id ="1-HQyY4P519xvcTGv-IskvNSQVmL9NkHs"
 url = f'https://drive.google.com/uc?export=download&id={file_id}'
 def load_model_from_drive(url):
