@@ -1,0 +1,22 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 960 174" width="960" height="174" role="img" aria-labelledby="title description" color="#172D39">
+<title id="title">Chest X-ray Study workflow</title>
+<desc id="description">JPG input → 224 × 224 pixels → Binary output</desc>
+<rect x="0" y="0" width="960" height="174" rx="18" fill="#FBF5E8" opacity="1"/>
+<g transform="translate(142 25) scale(1)">
+<path d="M3 5H33V31H3ZM3 26L11 18L16 23L24 13L33 22M11 12h.5" stroke="#424892" stroke-width="2.6" opacity="1" fill="none" stroke-linejoin="round" stroke-linecap="round"/>
+</g>
+<text x="160" y="106" font-family="Georgia, serif" font-size="28" font-weight="700" fill="#172D39" text-anchor="middle">JPG input</text>
+<text x="160" y="138" font-family="Arial, sans-serif" font-size="21" font-weight="500" fill="#485861" text-anchor="middle">Single image</text>
+<path d="M208 43h224m-10 -8l10 8 -10 8" stroke="#424892" stroke-width="2" opacity="0.65" fill="none" stroke-linejoin="round" stroke-linecap="round"/>
+<g transform="translate(462 25) scale(1)">
+<path d="M2 11L18 3L34 11L18 19ZM2 18L18 26L34 18M2 25L18 33L34 25" stroke="#424892" stroke-width="2.6" opacity="1" fill="none" stroke-linejoin="round" stroke-linecap="round"/>
+</g>
+<text x="480" y="106" font-family="Georgia, serif" font-size="28" font-weight="700" fill="#172D39" text-anchor="middle">224 × 224 pixels</text>
+<text x="480" y="138" font-family="Arial, sans-serif" font-size="21" font-weight="500" fill="#485861" text-anchor="middle">Scale by 255</text>
+<path d="M528 43h224m-10 -8l10 8 -10 8" stroke="#424892" stroke-width="2" opacity="0.65" fill="none" stroke-linejoin="round" stroke-linecap="round"/>
+<g transform="translate(782 25) scale(1)">
+<path d="M2 19H9L13 7L21 31L25 15L28 19H34" stroke="#424892" stroke-width="2.6" opacity="1" fill="none" stroke-linejoin="round" stroke-linecap="round"/>
+</g>
+<text x="800" y="106" font-family="Georgia, serif" font-size="28" font-weight="700" fill="#172D39" text-anchor="middle">Binary output</text>
+<text x="800" y="138" font-family="Arial, sans-serif" font-size="21" font-weight="500" fill="#485861" text-anchor="middle">Threshold 0.5</text>
+</svg>

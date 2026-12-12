@@ -1,0 +1,62 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 960 276" width="960" height="276" role="img" aria-labelledby="title description" color="#172D39">
+<title id="title">Chest X-ray Study</title>
+<desc id="description">A binary classifier and two training studies. · Streamlit · TensorFlow</desc>
+<rect x="0" y="0" width="960" height="276" rx="18" fill="#FBF5E8" opacity="1"/>
+<defs><linearGradient id="wash" x1="0" x2="1" y1="0" y2=".34"><stop stop-color="#FBF5E8"/><stop offset="1" stop-color="#e0e3f5"/></linearGradient></defs>
+<rect x="0" y="0" width="960" height="276" rx="18" fill="url(#wash)" opacity="1"/>
+<text x="40" y="50" font-family="Arial, sans-serif" font-size="18" font-weight="700" fill="#424892" text-anchor="start">RADIOGRAPH STUDY</text>
+<path d="M40 66H580M40 203H580" stroke="#424892" stroke-width="1.3" opacity="1" fill="none" stroke-linejoin="round" stroke-linecap="round"/>
+<path d="M613 28V248M637 58V37H659M893 37H915V58M637 218V239H659M893 239H915V218" stroke="#424892" stroke-width="1.6" opacity="1" fill="none" stroke-linejoin="round" stroke-linecap="round"/>
+<path d="M635 26h1" stroke="#424892" stroke-width="2" opacity="0.5" fill="none" stroke-linejoin="round" stroke-linecap="round"/>
+<path d="M645 26h1" stroke="#424892" stroke-width="2" opacity="0.5" fill="none" stroke-linejoin="round" stroke-linecap="round"/>
+<path d="M655 26h1" stroke="#424892" stroke-width="2" opacity="0.5" fill="none" stroke-linejoin="round" stroke-linecap="round"/>
+<path d="M665 26h1" stroke="#424892" stroke-width="2" opacity="0.5" fill="none" stroke-linejoin="round" stroke-linecap="round"/>
+<path d="M675 26h1" stroke="#424892" stroke-width="2" opacity="0.5" fill="none" stroke-linejoin="round" stroke-linecap="round"/>
+<path d="M685 26h1" stroke="#424892" stroke-width="2" opacity="0.5" fill="none" stroke-linejoin="round" stroke-linecap="round"/>
+<path d="M695 26h1" stroke="#424892" stroke-width="2" opacity="0.5" fill="none" stroke-linejoin="round" stroke-linecap="round"/>
+<path d="M705 26h1" stroke="#424892" stroke-width="2" opacity="0.5" fill="none" stroke-linejoin="round" stroke-linecap="round"/>
+<path d="M715 26h1" stroke="#424892" stroke-width="2" opacity="0.5" fill="none" stroke-linejoin="round" stroke-linecap="round"/>
+<path d="M725 26h1" stroke="#424892" stroke-width="2" opacity="0.5" fill="none" stroke-linejoin="round" stroke-linecap="round"/>
+<path d="M735 26h1" stroke="#424892" stroke-width="2" opacity="0.5" fill="none" stroke-linejoin="round" stroke-linecap="round"/>
+<path d="M745 26h1" stroke="#424892" stroke-width="2" opacity="0.5" fill="none" stroke-linejoin="round" stroke-linecap="round"/>
+<path d="M755 26h1" stroke="#424892" stroke-width="2" opacity="0.5" fill="none" stroke-linejoin="round" stroke-linecap="round"/>
+<path d="M765 26h1" stroke="#424892" stroke-width="2" opacity="0.5" fill="none" stroke-linejoin="round" stroke-linecap="round"/>
+<path d="M775 26h1" stroke="#424892" stroke-width="2" opacity="0.5" fill="none" stroke-linejoin="round" stroke-linecap="round"/>
+<path d="M785 26h1" stroke="#424892" stroke-width="2" opacity="0.5" fill="none" stroke-linejoin="round" stroke-linecap="round"/>
+<path d="M795 26h1" stroke="#424892" stroke-width="2" opacity="0.5" fill="none" stroke-linejoin="round" stroke-linecap="round"/>
+<path d="M805 26h1" stroke="#424892" stroke-width="2" opacity="0.5" fill="none" stroke-linejoin="round" stroke-linecap="round"/>
+<path d="M815 26h1" stroke="#424892" stroke-width="2" opacity="0.5" fill="none" stroke-linejoin="round" stroke-linecap="round"/>
+<path d="M825 26h1" stroke="#424892" stroke-width="2" opacity="0.5" fill="none" stroke-linejoin="round" stroke-linecap="round"/>
+<path d="M835 26h1" stroke="#424892" stroke-width="2" opacity="0.5" fill="none" stroke-linejoin="round" stroke-linecap="round"/>
+<path d="M845 26h1" stroke="#424892" stroke-width="2" opacity="0.5" fill="none" stroke-linejoin="round" stroke-linecap="round"/>
+<path d="M855 26h1" stroke="#424892" stroke-width="2" opacity="0.5" fill="none" stroke-linejoin="round" stroke-linecap="round"/>
+<path d="M865 26h1" stroke="#424892" stroke-width="2" opacity="0.5" fill="none" stroke-linejoin="round" stroke-linecap="round"/>
+<path d="M875 26h1" stroke="#424892" stroke-width="2" opacity="0.5" fill="none" stroke-linejoin="round" stroke-linecap="round"/>
+<path d="M885 26h1" stroke="#424892" stroke-width="2" opacity="0.5" fill="none" stroke-linejoin="round" stroke-linecap="round"/>
+<path d="M895 26h1" stroke="#424892" stroke-width="2" opacity="0.5" fill="none" stroke-linejoin="round" stroke-linecap="round"/>
+<path d="M905 26h1" stroke="#424892" stroke-width="2" opacity="0.5" fill="none" stroke-linejoin="round" stroke-linecap="round"/>
+<path d="M915 26h1" stroke="#424892" stroke-width="2" opacity="0.5" fill="none" stroke-linejoin="round" stroke-linecap="round"/>
+<text x="40" y="139" font-family="Georgia, serif" font-size="54" font-weight="700" fill="#172D39" text-anchor="start">Chest X-ray Study</text>
+<text x="40" y="180" font-family="Arial, sans-serif" font-size="22" font-weight="500" fill="#485861" text-anchor="start">A binary classifier and two training studies.</text>
+<text x="107.1" y="233" font-family="Georgia, serif" font-size="19" font-weight="600" fill="#424892" text-anchor="middle">Streamlit</text>
+<text x="257.2" y="233" font-family="Georgia, serif" font-size="19" font-weight="600" fill="#424892" text-anchor="middle">TensorFlow</text>
+<g transform="translate(646 49) scale(0.99)">
+<rect x="51" y="6" width="158" height="168" rx="18" fill="#424892" opacity="0.11"/>
+<rect x="51" y="6" width="158" height="168" rx="18" fill="none" stroke="#424892" stroke-width="2"/>
+<path d="M130 18V157M112 28L130 40L148 28" stroke="#172D39" stroke-width="2" opacity="1" fill="none" stroke-linejoin="round" stroke-linecap="round"/>
+<g transform="translate(130 0) scale(1 1)"><path d="M8 49Q35 26 51 80T37 142Q7 148 8 114Z" stroke="#424892" stroke-width="2" opacity="1" fill="none" stroke-linejoin="round" stroke-linecap="round"/>
+<path d="M15 53q27 -5 41 11" stroke="#424892" stroke-width="1.5" opacity="1" fill="none" stroke-linejoin="round" stroke-linecap="round"/>
+<path d="M15 66q27 -5 41 11" stroke="#424892" stroke-width="1.5" opacity="1" fill="none" stroke-linejoin="round" stroke-linecap="round"/>
+<path d="M15 79q27 -5 41 11" stroke="#424892" stroke-width="1.5" opacity="1" fill="none" stroke-linejoin="round" stroke-linecap="round"/>
+<path d="M15 92q27 -5 41 11" stroke="#424892" stroke-width="1.5" opacity="1" fill="none" stroke-linejoin="round" stroke-linecap="round"/>
+<path d="M15 105q27 -5 41 11" stroke="#424892" stroke-width="1.5" opacity="1" fill="none" stroke-linejoin="round" stroke-linecap="round"/>
+<path d="M15 118q27 -5 41 11" stroke="#424892" stroke-width="1.5" opacity="1" fill="none" stroke-linejoin="round" stroke-linecap="round"/>
+</g><g transform="translate(130 0) scale(-1 1)"><path d="M8 49Q35 26 51 80T37 142Q7 148 8 114Z" stroke="#424892" stroke-width="2" opacity="1" fill="none" stroke-linejoin="round" stroke-linecap="round"/>
+<path d="M15 53q27 -5 41 11" stroke="#424892" stroke-width="1.5" opacity="1" fill="none" stroke-linejoin="round" stroke-linecap="round"/>
+<path d="M15 66q27 -5 41 11" stroke="#424892" stroke-width="1.5" opacity="1" fill="none" stroke-linejoin="round" stroke-linecap="round"/>
+<path d="M15 79q27 -5 41 11" stroke="#424892" stroke-width="1.5" opacity="1" fill="none" stroke-linejoin="round" stroke-linecap="round"/>
+<path d="M15 92q27 -5 41 11" stroke="#424892" stroke-width="1.5" opacity="1" fill="none" stroke-linejoin="round" stroke-linecap="round"/>
+<path d="M15 105q27 -5 41 11" stroke="#424892" stroke-width="1.5" opacity="1" fill="none" stroke-linejoin="round" stroke-linecap="round"/>
+<path d="M15 118q27 -5 41 11" stroke="#424892" stroke-width="1.5" opacity="1" fill="none" stroke-linejoin="round" stroke-linecap="round"/>
+</g></g>
+</svg>
